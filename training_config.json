@@ -1,0 +1,20 @@
+{
+  "dataset_dir": "dataset",
+  "checkpoints_dir": "checkpoints",
+  "results_dir": "evaluation_results",
+  "use_synthetic": true,
+  "num_samples": 200,
+  "batch_size": 16,
+  "learning_rate": 2e-5,
+  "num_epochs": 40,
+  "max_length": 128,
+  "model_name": "distilbert-base-uncased",
+  "dropout_rate": 0.1,
+  "weight_decay": 0.01,
+  "warmup_steps": 100,
+  "max_grad_norm": 1.0,
+  "freeze_bert": false,
+  "device": "auto",
+  "eval_split": "test",
+  "ldc_path": null
+}

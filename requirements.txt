@@ -1,0 +1,15 @@
+torch>=2.4.1
+transformers>=4.40.0
+torchcrf>=1.1.0
+datasets>=2.13.0
+numpy>=1.26.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+PyYAML>=6.0
+tqdm>=4.64.0
+scikit-learn>=1.2.0
+# ASR dependencies
+openai-whisper>=20231117
+librosa>=0.10.0
+soundfile>=0.12.1
+pyaudio>=0.2.11
